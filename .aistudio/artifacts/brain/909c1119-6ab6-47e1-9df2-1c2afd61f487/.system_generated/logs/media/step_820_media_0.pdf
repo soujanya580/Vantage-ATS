@@ -1,0 +1,1548 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 7800
+>>
+stream
+0.5670000000000001 w
+0 G
+0.04 0.06 0.09 rg
+0. 841.8899999999999864 595.2755905511811534 -102.0472440944882067 re
+f
+0.08 0.72 0.65 rg
+0. 744.0947244094487587 595.2755905511811534 -4.2519685039370083 re
+f
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+0.933 0.949 0.965 rg
+45.354330708661422 802.2049606299212883 Td
+(AI Interview Report — Clayworks) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.58 0.639 0.722 rg
+45.354330708661422 779.5277952755905062 Td
+(Priya  •  Full Stack Developer  •  Technical Mode  •  Interviewer: AI Interviewer) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.58 0.639 0.722 rg
+45.354330708661422 759.6852755905511003 Td
+(Scheduled: 2026-12-09 at 2:00 PM \(Asia/Kolkata\)  •  Time taken: 10m 05s) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.463 0.431 rg
+45.354330708661422 714.3309448818897636 Td
+(EVALUATION SCORES) Tj
+ET
+0.8 0.84 0.88 RG
+45.354330708661422 708.6616535433070112 m
+549.9212598425197029 708.6616535433070112 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 691.6537795275589815 Td
+(Overall: 88%   |   Technical: 90%   |   Communication: 84%   |   Problem Solving: 89%   |   Role Fit: 90%) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 674.6459055118109518 Td
+(Questions Answered: 8 / 8   |   Time Taken: 10m 05s) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 655.6537795275589815 Td
+(Recommendation: Strong) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 634.3939370078740012 Td
+(Priya demonstrated strong full-stack depth across Next.js, Node.js, TypeScript, and PostgreSQL, consistently) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 620.2207086614173477 Td
+(offering production-ready architectural patterns. Tightening up response completeness so that every part of) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 606.0474803149605805 Td
+(multi-part questions is fully addressed will make her delivery even stronger.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.463 0.431 rg
+45.354330708661422 580.5356692913385359 Td
+(STRENGTHS) Tj
+ET
+0.8 0.84 0.88 RG
+45.354330708661422 574.8663779527558972 m
+549.9212598425197029 574.8663779527558972 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 557.8585039370077538 Td
+(• Deep, practical knowledge of PostgreSQL concurrency and indexing, including GIST exclusion constraints with) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 543.6852755905511003 Td
+(tstzrange, partial indexes, pg_trgm, and table partitioning.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 529.5120472440944468 Td
+(• Strong full-stack architecture instincts across Next.js Server/Client Components, Node.js event-loop) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 515.3388188976377933 Td
+(diagnostics, and secure JWT/HttpOnly cookie authentication.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 501.1655905511810261 Td
+(• Clear, structured approach to cross-tier debugging and API contract alignment using shared TypeScript/Zod) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 486.9923622047243725 Td
+(schemas.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.463 0.431 rg
+45.354330708661422 464.3151968503937042 Td
+(AREAS TO IMPROVE) Tj
+ET
+0.8 0.84 0.88 RG
+45.354330708661422 458.6459055118110086 m
+549.9212598425197029 458.6459055118110086 l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 441.6380314960629789 Td
+(• Several responses were cut off or incomplete at the end; practice concise delivery so key implementation) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 427.4648031496062686 Td
+(details \(such as CSRF mitigation or final results\) are fully stated.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 413.2915748031495582 Td
+(• Include concrete metrics or measurable outcomes when discussing past project optimizations and debugging) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 399.1183464566929047 Td
+(results.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.463 0.431 rg
+45.354330708661422 373.6065354330708601 Td
+(PER-QUESTION FEEDBACK & IDEAL ANSWER HINTS) Tj
+ET
+0.8 0.84 0.88 RG
+45.354330708661422 367.9372440944881646 m
+549.9212598425197029 367.9372440944881646 l
+S
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 350.9293700787401349 Td
+(Q1 [technical] — Score: 88%: In Next.js and React, how do you decide between Server Components and) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 337.323070866141677 Td
+(Client Components when building a SaaS portal with real-time analytics?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 323.7167716535432191 Td
+(Feedback: Strong architectural principle for Next.js App Router boundaries and real-time data hydration.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 310.3939370078740012 Td
+(Ideal Answer Hint: Briefly mention how you handle reconnection, deduplication, or initial state synchronization) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 297.0711023622046696 Td
+(when the client stream takes over.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 275.2443307086614368 Td
+(Q2 [technical] — Score: 94%: How would you design a PostgreSQL schema and indexing strategy for a) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 261.6380314960629221 Td
+(workspace scheduling system to prevent double-booking under concurrent requests?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 248.0317322834645211 Td
+(Feedback: Excellent, production-grade database design that prevents race conditions at the storage layer.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 234.7088976377951894 Td
+(Ideal Answer Hint: Also mention enabling the btree_gist extension if combining scalar columns like) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 221.3860629921259715 Td
+(workspace_id with tstzrange.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 199.5592913385827387 Td
+(Q3 [project-based] — Score: 86%: In your Portfolio & Task Tracker project, how did you implement) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 185.952992125984224 Td
+(role-based authentication and ensure the REST API endpoints were securely protected?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 172.346692913385823 Td
+(Feedback: Solid security fundamentals, though the follow-up answer cut off before addressing CSRF protection.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 159.0238582677164914 Td
+(Ideal Answer Hint: Explicitly mention SameSite cookie attributes and CSRF tokens \(or double-submit cookies\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 145.7010236220472734 Td
+(for state-changing requests.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 123.8742519685039269 Td
+(Q4 [project-based] — Score: 87%: Tell me about your API Analytics Service—how did you optimize) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 110.2679527559055259 Td
+(PostgreSQL indexed search and handle large CSV/PDF report generation without blocking the Node.js) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 96.6616535433070112 Td
+(event loop?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 83.0553543307086102 Td
+(Feedback: Strong PostgreSQL optimization strategy, though the response ended before detailing how CSV/PDF) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 69.7325196850393922 Td
+(generation avoided blocking the Node.js event loop.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 7768
+>>
+stream
+0.5670000000000001 w
+0.8 0.84 0.88 RG
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 785.1970866141732586 Td
+(Ideal Answer Hint: Detail using Node.js streams, worker threads, or an asynchronous job queue \(e.g., BullMQ\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 771.8742519685039269 Td
+(for non-blocking report generation.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 750.0474803149605805 Td
+(Q5 [scenario] — Score: 88%: Imagine a Clayworks member reports that a real-time analytics dashboard is) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 736.4411811023621794 Td
+(lagging when filtering large datasets. How would you diagnose and resolve the bottleneck across the) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 722.8348818897637784 Td
+(React frontend, Node.js API, and PostgreSQL?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 709.2285826771653774 Td
+(Feedback: Good systematic diagnosis across frontend and backend, though PostgreSQL-layer tools and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 695.9057480314960458 Td
+(concrete fixes were cut short.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 682.5829133858267141 Td
+(Ideal Answer Hint: Include debouncing/AbortController on the frontend, caching/pagination in Node.js, and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 669.2600787401574962 Td
+(EXPLAIN ANALYZE in PostgreSQL.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 647.4333070866141497 Td
+(Q6 [scenario] — Score: 88%: You are given a complex Figma spec for a new workspace scheduling view) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 633.8270078740157487 Td
+(with tight deadlines. How do you structure your TypeScript types, Tailwind CSS components, and API) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 620.2207086614173477 Td
+(contracts to ship a well-tested release?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 606.614409448818833 Td
+(Feedback: Very practical workflow for shipping typed, maintainable UI under tight deadlines.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 593.291574803149615 Td
+(Ideal Answer Hint: Mention adding component-level tests or Storybook/visual checks to catch regressions) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 579.9687401574802834 Td
+(before release.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 558.1419685039370506 Td
+(Q7 [behavioral] — Score: 86%: Describe a time you had to debug a difficult full-stack issue between a) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 544.5356692913385359 Td
+(frontend client and a backend API. What steps did you take to isolate the root cause?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 530.9293700787401349 Td
+(Feedback: Clear root-cause isolation using DevTools and server logs, though the final Result section was left) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 517.6065354330708033 Td
+(incomplete.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 504.2837007874015285 Td
+(Ideal Answer Hint: Conclude with the concrete fix \(e.g., standardizing on ISO-8601 UTC strings\) and the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 490.9608661417322537 Td
+(measurable impact on error rates.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 469.1340944881889072 Td
+(Q8 [behavioral] — Score: 88%: How do you prioritize code quality and automated testing when working) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 455.5277952755904494 Td
+(independently on self-directed projects versus collaborating in a team environment?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 441.9214960629919915 Td
+(Feedback: Mature, pragmatic perspective on balancing velocity and reliability across different team contexts.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 428.5986614173227736 Td
+(Ideal Answer Hint: Mention how you handle test flakiness or coverage thresholds in CI pipelines.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.463 0.431 rg
+45.354330708661422 401.1025984251967884 Td
+(INTERVIEW Q&A TRANSCRIPT) Tj
+ET
+0.8 0.84 0.88 RG
+45.354330708661422 395.4333070866140929 m
+549.9212598425197029 395.4333070866140929 l
+S
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 378.4254330708660632 Td
+(Q1 [technical]: In Next.js and React, how do you decide between Server Components and Client) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 364.8191338582676053 Td
+(Components when building a SaaS portal with real-time analytics?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 351.2128346456691474 Td
+(Answer: When building a SaaS portal with real-time analytics in Next.js, the golden rule is simple: keep) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 337.6065354330706896 Td
+(everything a Server Component by default, and push Client Components down to the smallest possible leaves) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 324.0002362204722886 Td
+(of your UI tree.) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 307.5592913385823977 Td
+(Follow-up: How would you handle real-time analytics updates, like WebSockets or polling, within that Server) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 293.9529921259839966 Td
+(and Client Component boundary?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 280.3466929133854819 Td
+(Response: To handle real-time updates cleanly across the Server and Client Component boundary,  I will use) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 266.7403937007870809 Td
+(the "Server Seed, Client Stream" pattern.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 241.7955118110232888 Td
+(Q2 [technical]: How would you design a PostgreSQL schema and indexing strategy for a workspace) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 228.1892125984247741 Td
+(scheduling system to prevent double-booking under concurrent requests?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 214.5829133858263731 Td
+(Answer: To prevent double-booking under high concurrency in PostgreSQL, rely on database-level exclusion) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 200.9766141732278584 Td
+(constraints \(EXCLUDE USING GIST\) paired with tstzrange \(timestamp with time zone range\) types, rather than) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 187.3703149606294573 Td
+(application-level checks.) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 170.9293700787395665 Td
+(Follow-up: How would you structure that exclusion constraint to ignore cancelled bookings, and how should the) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 157.3230708661411654 Td
+(API handle a constraint violation?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 143.7167716535426507 Td
+(Response: To ignore cancelled bookings in PostgreSQL, attach a partial index WHERE clause directly to the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 130.1104724409442497 Td
+(EXCLUDE constraint, and catch PostgreSQL SQLSTATE 23P01 \(exclusion_violation\) in your API layer to return) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 116.504173228345735 Td
+(an HTTP 409 Conflict.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 8244
+>>
+stream
+0.5670000000000001 w
+0.8 0.84 0.88 RG
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 785.1970866141732586 Td
+(Q3 [project-based]: In your Portfolio & Task Tracker project, how did you implement role-based) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 771.5907874015747439 Td
+(authentication and ensure the REST API endpoints were securely protected?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 757.9844881889763428 Td
+(Answer: i used ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 744.3781889763779418 Td
+(1. Authentication & Session Flow \(JWT + HTTP-Only Cookies\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 717.1655905511811397 Td
+(To keep user sessions secure without exposing tokens to Cross-Site Scripting \(XSS\) attacks:) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 703.559291338582625 Td
+(• Password Hashing: User passwords are never stored in plain text; they are hashed using bcrypt \(or Argon2\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 689.952992125984224 Td
+(with a salt factor before saving to the database.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 676.346692913385823 Td
+(• Token Issuance: Upon login, the server generates a short-lived Access Token \(JWT\) containing the user's id) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 662.7403937007874219 Td
+(and role \(e.g., ADMIN, MANAGER, MEMBER\) and a longer-lived Refresh Token.) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 646.2994488188976447 Td
+(Follow-up: How did your backend middleware enforce those roles on each REST endpoint, and how did you) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 632.6931496062992437 Td
+(prevent CSRF attacks?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 619.0868503937008427 Td
+(Response: "On the backend, I chained two lightweight middleware functions on protected routes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 605.480551181102328 Td
+(First, an authenticate middleware extracts the JWT from the HttpOnly cookie, verifies its cryptographic) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 591.8742519685040406 Td
+(signature, and attaches the decoded user ID and role to req.user. Second, I wrote a higher-order) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 578.2679527559055259 Td
+(authorize\(...allowedRoles\) middleware factory. When defining a route—like DELETE /api/projects/:id—I pass) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 564.6616535433071249 Td
+(authorize\('ADMIN', 'MANAGER'\) right into the route chain. It checks if req.user.role is in that allowed list; if not, it) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 551.0553543307087239 Td
+(immediately short-circuits with a 403 Forbidden before hitting the controller.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 526.1104724409449318 Td
+(Q4 [project-based]: Tell me about your API Analytics Service—how did you optimize PostgreSQL indexed) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 512.5041732283465308 Td
+(search and handle large CSV/PDF report generation without blocking the Node.js event loop?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 498.8978740157481298 Td
+(Answer: "In my API Analytics Service, we dealt with millions of request logs, so standard queries and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 485.2915748031496719 Td
+(synchronous file exports quickly became bottlenecks.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 471.685275590551214 Td
+(On the database side, I optimized search in three steps: first, I replaced leading-wildcard LIKE '%term%' queries) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 458.0789763779527561 Td
+(with GIN trigram \(pg_trgm\) indexes for endpoint paths and error messages, alongside composite B-Tree indexes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 444.4726771653542983 Td
+(on \(tenant_id, created_at DESC\) so dashboard filters could perform fast Index-Only Scans. Second, I) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 430.8663779527558404 Td
+(partitioned the logs table by month so queries only scanned active time ranges instead of the whole table. And) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 417.2600787401573825 Td
+(third, I replaced slow OFFSET pagination with keyset \(cursor\) pagination so deep page lookups stayed constant) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 403.6537795275589247 Td
+(time.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 390.0474803149604668 Td
+(For large CSV and PDF exports, buffering 100,000 rows in memory or rendering PDFs synchronously would) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 376.4411811023620089 Td
+(block the Node.js event loop and spike RAM. For CSVs, I used PostgreSQL database cursors) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 362.834881889763551 Td
+(\(pg-query-stream\) piped directly into Node.js Streams \(fast-csv\) and streamed straight to the HTTP response or) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 349.2285826771650932 Td
+(S3—keeping memory usage flat at a few megabytes. For CPU-heavy PDF generation, I offloaded the work out) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 335.6222834645666353 Td
+(of the main event loop using Node.js worker_threads \(or a background BullMQ job queue\), returning a 202) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 322.0159842519682343 Td
+(Accepted status and notifying the user once the file was ready.") Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 297.0711023622043285 Td
+(Q5 [scenario]: Imagine a Clayworks member reports that a real-time analytics dashboard is lagging when) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 283.4648031496059275 Td
+(filtering large datasets. How would you diagnose and resolve the bottleneck across the React frontend,) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 269.8585039370074128 Td
+(Node.js API, and PostgreSQL?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 256.2522047244090118 Td
+(Answer: When a user reports lag while filtering a real-time analytics dashboard, the problem is rarely isolated to) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 242.645905511810497 Td
+(one tier—it is usually a chain reaction where rapid UI filter changes trigger overlapping heavy API requests that) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 229.039606299212096 Td
+(stall the Node.js event loop and force slow PostgreSQL scans.) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 212.5986614173223188 Td
+(Follow-up: Can you walk through the specific diagnostic tools and concrete optimizations you would apply at) Tj
+ET
+BT
+/F3 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 198.9923622047238041 Td
+(each of those three layers?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 185.3860629921254031 Td
+(Response: 1. React Frontend Layer) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 144.5671653543299726 Td
+(Diagnostic Tools) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 117.3545669291330569 Td
+( •   C h r o m e   D e v T o o l s  !’   N e t w o r k   T a b :   F i l t e r   b y   F e t c h / X H R .   L o o k   f o r   W a t e r f a l l   p i l i n g   \( d o z e n s   o f   o v e r l a p p i n g) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 103.7482677165346558 Td
+(requests firing per keystroke\) and compare Waiting for server response \(TTFB\) vs. Content Download. ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 90.1419685039361411 Td
+(2. Node.js API Layer) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 7805
+>>
+stream
+0.5670000000000001 w
+0.8 0.84 0.88 RG
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 785.1970866141732586 Td
+(Diagnostic Tools) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 757.9844881889763428 Td
+(• Event Loop Lag Monitoring \(perf_hooks\): Use monitorEventLoopDelay\(\) \(or APM tools like Datadog /) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 744.3781889763779418 Td
+(OpenTelemetry / Clinic.js Flame\) to check if synchronous JavaScript CPU work is blocking incoming requests.1.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 730.7718897637795408 Td
+(Brotli/Gzip Compression & Strict Field Projection:) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 717.1655905511811397 Td
+(Enable compression middleware \(or reverse-proxy compression in Nginx/Cloudflare\) and explicitly SELECT only) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 703.559291338582625 Td
+(the columns needed by the UI \(excluding large raw request/response headers unless the user opens a single) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 689.952992125984224 Td
+(log drawer\).) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 665.0081102362205456 Td
+(Q6 [scenario]: You are given a complex Figma spec for a new workspace scheduling view with tight) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 651.4018110236220309 Td
+(deadlines. How do you structure your TypeScript types, Tailwind CSS components, and API contracts to) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 637.7955118110236299 Td
+(ship a well-tested release?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 624.1892125984252289 Td
+(Answer: "When facing a complex UI spec under a tight deadline, my top priority is eliminating integration) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 610.5829133858268278 Td
+(surprises between the frontend and backend on day one.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 596.9766141732284268 Td
+(First, I lock down a single source of truth for the API contract and TypeScript types—using either an OpenAPI) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 583.3703149606299121 Td
+(spec or a shared Zod schema package. That way, the frontend and backend teams can build in parallel against) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 569.7640157480315111 Td
+(typed mock responses without waiting for live endpoints.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 556.15771653543311 Td
+(Second, for the Tailwind CSS components, I break the Figma design down into three clear layers before writing) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 542.551417322834709 Td
+(markup: design tokens in tailwind.config \(for colors, spacing, and status variants\), headless UI primitives \(like) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 528.945118110236308 Td
+(Radix or Headless UI\) for tricky accessibility pieces like date pickers and modals, and composable domain) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 515.3388188976377933 Td
+(components—like <TimelineGrid>, <BookingSlot>, and <FilterBar>—using cva \(class-variance-authority\) to) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 501.7325196850394491 Td
+(cleanly manage visual states like 'available', 'booked', or 'conflict'. Finally, to ship fast without sacrificing quality, I) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 488.1262204724410481 Td
+(focus testing where bugs actually hurt: unit tests on pure scheduling logic like timezone conversions and overlap) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 474.5199212598425902 Td
+(detection, integration tests with React Testing Library and MSW to verify user booking flows, and one) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 460.9136220472441323 Td
+(end-to-end Playwright test covering the critical happy path and double-booking conflict state.") Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 435.9687401574802834 Td
+(Q7 [behavioral]: Describe a time you had to debug a difficult full-stack issue between a frontend client and) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 422.3624409448818255 Td
+(a backend API. What steps did you take to isolate the root cause?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 408.7561417322833677 Td
+(Answer: Situation: "In my workspace scheduling app, users reported bookings appearing to succeed on the) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 395.1498425196849098 Td
+(React frontend, only to vanish on refresh—or randomly fail with a 400 error for users in certain timezones.") Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 381.5435433070864519 Td
+(Action: "To isolate it, I preserved Chrome DevTools Network logs and compared the outgoing JSON payload) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 367.9372440944879941 Td
+(against our Node.js request logs. I found two issues: the frontend was sending local timestamps without UTC) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 354.3309448818895362 Td
+(offsets—which caused PostgreSQL's tstzrange check to fail when dates crossed midnight—and our React) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 340.7246456692910783 Td
+(optimistic UI update wasn't rolling back when the API returned an error.") Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 327.1183464566926204 Td
+(Result: "I standardized all payloads to strict UTC ISO strings using a shared Zod schema and added an onError) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 313.5120472440941057 Td
+(rollback handler to the React mutation, completely eliminating the silent booking drops.") Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 288.5671653543303137 Td
+(Q8 [behavioral]: How do you prioritize code quality and automated testing when working independently) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+45.354330708661422 274.9608661417319126 Td
+(on self-directed projects versus collaborating in a team environment?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 261.3545669291333979 Td
+(Answer: "When working independently, I optimize for speed while protecting the highest-risk logic. I rely on strict) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 247.7482677165349969 Td
+(TypeScript, ESLint, and Prettier to catch basic bugs automatically, and I focus my automated tests on critical) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 234.1419685039364822 Td
+(core logic—like auth flows, database constraints, or payment/booking calculations—rather than testing static UI.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 220.5356692913380812 Td
+(In a team environment, code quality becomes a shared contract so teammates can move fast without breaking) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 206.9293700787395665 Td
+(each other's work. I prioritize comprehensive integration and E2E tests in CI/CD pipelines, enforce PR reviews,) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 193.3230708661411654 Td
+(and use shared API schemas and consistent conventions so the codebase stays predictable and maintainable) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 179.7167716535426507 Td
+(for everyone.") Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R ]
+/Count 4
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 11 0 R
+/F2 12 0 R
+/F3 13 0 R
+/F4 14 0 R
+/F5 15 0 R
+/F6 16 0 R
+/F7 17 0 R
+/F8 18 0 R
+/F9 19 0 R
+/F10 20 0 R
+/F11 21 0 R
+/F12 22 0 R
+/F13 23 0 R
+/F14 24 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+25 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261209132057+05'30')
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000032390 00000 n 
+0000034230 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008004 00000 n 
+0000008141 00000 n 
+0000015961 00000 n 
+0000016098 00000 n 
+0000024394 00000 n 
+0000024532 00000 n 
+0000032465 00000 n 
+0000032591 00000 n 
+0000032722 00000 n 
+0000032856 00000 n 
+0000032994 00000 n 
+0000033118 00000 n 
+0000033247 00000 n 
+0000033379 00000 n 
+0000033515 00000 n 
+0000033643 00000 n 
+0000033770 00000 n 
+0000033899 00000 n 
+0000034032 00000 n 
+0000034134 00000 n 
+0000034483 00000 n 
+0000034569 00000 n 
+trailer
+<<
+/Size 27
+/Root 26 0 R
+/Info 25 0 R
+/ID [ <6E5A9484BB3C9192B4184F2285C92E2A> <6E5A9484BB3C9192B4184F2285C92E2A> ]
+>>
+startxref
+34673
+%%EOF
